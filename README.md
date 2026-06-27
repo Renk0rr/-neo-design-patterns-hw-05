@@ -1,13 +1,6 @@
-# neo-design-patterns-hw-04
+# neo-design-patterns-hw-06
 
-Реалізовані патерни:
-
-1. Singleton: Обмежено створення AppConfigService до одного екземпляра для єдиної точки доступу до конфігурації.
-2. Builder: Створено DocumentBuilder для покрокового формування структурованих документів.
-3. Prototype: Реалізовано глибоке клонування об'єктів UserProfile через метод clone().
-
-Запуск прикладів:
-
-1. Singleton: `npx ts-node src/singleton/main.ts`
-2. Builder: `npx ts-node src/builder/main.ts`
-3. Prototype: `npx ts-node src/prototype/main.ts`
+1. Реалізовано консольну утиліту для аналізу файлової системи.
+2. Було використано два патерни: фасад та адаптер.
+3. `ReportManager` керує всім процесом. Всередині використовує `AnalyzerFacade`, який з'єднує аналізатор з потрібним форматом виводу.
+4. Кожен формат (JSON, CSV, XML) реалізований як окремий клас з однаковим інтерфейсом.
